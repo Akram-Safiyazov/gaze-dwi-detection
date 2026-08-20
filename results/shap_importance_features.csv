@@ -1,0 +1,84 @@
+feature,construct,D1 vs D2,D1 vs D3,D1 vs D4,combined
+n_fixations_Road,Road fixations,0.980253,0.767634,0.951631,0.90218
+mean_fix_duration_Road,Road fixations,0.360283,0.678108,0.34911,0.459318
+cv_fix_duration_Road,Road fixations,2.499299,0.507057,0.874183,1.32337
+n_fixations_AnyMirror,Mirror fixations,0.218671,0.298769,0.098022,0.205041
+mean_fix_duration_AnyMirror,Mirror fixations,1.330009,0.698739,2.237992,1.42339
+cv_fix_duration_AnyMirror,Mirror fixations,0.591265,0.284157,0.447002,0.444789
+n_fixations_Dashboard,Dashboard fixations,0.146457,1.388,0.869703,0.784472
+mean_fix_duration_Dashboard,Dashboard fixations,0.578382,1.293912,0.800986,0.88248
+cv_fix_duration_Dashboard,Dashboard fixations,2.699938,2.041644,3.731531,2.825069
+n_fixations_Other,Other fixations,0.296303,0.21673,0.655693,0.388288
+mean_fix_duration_Other,Other fixations,4.374573,2.343369,1.777485,2.867746
+cv_fix_duration_Other,Other fixations,2.659146,1.723257,1.555432,1.995293
+n_checks_Dashboard,Dashboard checks,0.698061,1.145601,0.359423,0.731767
+mean_inter_check_interval_Dashboard,Dashboard checks,1.973196,1.051141,0.960856,1.343737
+cv_inter_check_interval_Dashboard,Dashboard checks,1.602972,0.64021,0.926329,1.070297
+n_checks_AnyMirror,Mirror checks,0.030078,0.14075,0.061751,0.07621
+mean_inter_check_interval_AnyMirror,Mirror checks,1.353011,1.33331,0.724916,1.140952
+cv_inter_check_interval_AnyMirror,Mirror checks,0.281386,0.631126,0.76358,0.552305
+n_checks_Other,Other checks,0.1086,0.132749,0.123961,0.121433
+mean_inter_check_interval_Other,Other checks,0.31155,0.659603,0.387118,0.448758
+cv_inter_check_interval_Other,Other checks,0.603597,0.685151,0.353113,0.547917
+n_transitions,Scanpath volume and unpredictability,1.864981,3.006943,2.144196,2.325405
+transition_entropy,Scanpath volume and unpredictability,2.360958,3.239791,4.622041,3.3854
+stationary_entropy,Scanpath volume and unpredictability,0.788531,0.616139,0.398693,0.605161
+P_Road_to_Dashboard,Road to Dashboard exchange,0.657736,0.813682,0.797596,0.753927
+P_Dashboard_to_Road,Road to Dashboard exchange,1.171758,1.591219,2.451322,1.726335
+P_Road_to_AnyMirror,Road to Mirror exchange,0.545171,0.388816,1.15814,0.695391
+P_AnyMirror_to_Road,Road to Mirror exchange,1.129091,2.077071,0.827935,1.336772
+P_Road_to_None,Road to Other exchange,0.300164,0.381527,1.688474,0.781109
+P_None_to_Road,Road to Other exchange,0.228044,0.328267,0.427515,0.325752
+return_to_road_latency_mean,Return-to-road latency,7.050766,6.242056,4.58074,5.980555
+return_to_road_latency_max,Return-to-road latency,0.418812,2.458082,1.43834,1.411613
+horizontal_range_iqr,Fixation-cloud dispersion,0.500148,2.038497,3.193197,1.879153
+vertical_range_iqr,Fixation-cloud dispersion,0.239418,1.73838,4.664893,2.173046
+nni,Fixation-cloud dispersion,0.360866,0.770056,1.937615,1.009448
+fixation_rate,Fixation statistics,2.077386,1.78085,2.083158,1.983461
+fix_duration_median,Fixation statistics,0.352333,0.442447,0.439226,0.409907
+fix_duration_iqr,Fixation statistics,1.463454,0.518664,1.035354,1.017981
+fix_duration_p5,Fixation statistics,2.885535,2.387212,0.189058,1.841455
+fix_duration_p90,Fixation statistics,3.269158,1.223584,0.82403,1.807452
+saccade_amplitude_median,Saccade statistics,1.189785,2.306386,1.624665,1.692993
+saccade_amplitude_iqr,Saccade statistics,1.32449,1.514435,1.436867,1.422666
+saccade_amplitude_p5,Saccade statistics,0.673312,3.046934,2.772486,2.127718
+saccade_amplitude_p90,Saccade statistics,0.146044,0.967968,0.559801,0.54712
+frac_horizontal,Saccade statistics,1.463044,0.775095,0.486447,0.920934
+RR,Scanpath recurrence,0.094451,0.123062,0.237998,0.150706
+gzc_X_median,Gaze position x,4.252748,5.347127,1.318132,3.645304
+gzc_X_p05,Gaze position x,0.319581,0.107372,0.660086,0.362525
+gzc_X_p95,Gaze position x,0.729645,1.004259,0.357093,0.69637
+gzc_X_skew,Gaze position x,0.428935,0.801388,0.379655,0.533141
+gzc_X_kurtosis,Gaze position x,0.208179,0.122852,0.115043,0.150107
+gzc_Y_median,Gaze position y,0.721642,0.600112,1.986955,1.096749
+gzc_Y_p05,Gaze position y,0.724373,0.351616,0.659439,0.582665
+gzc_Y_p95,Gaze position y,0.666458,3.562486,3.609312,2.565957
+gzc_Y_skew,Gaze position y,2.762124,0.987824,0.276142,1.374692
+gzc_Y_kurtosis,Gaze position y,0.801561,1.115322,0.325652,0.747087
+vlc_X_median,Gaze velocity x,1.294984,0.577447,0.516335,0.808139
+vlc_X_iqr,Gaze velocity x,0.912524,1.436426,0.568008,0.968979
+vlc_X_p05,Gaze velocity x,0.180274,0.154992,0.448977,0.260102
+vlc_X_p95,Gaze velocity x,0.202111,0.274338,0.543581,0.337276
+vlc_X_skew,Gaze velocity x,1.195157,0.334975,0.956266,0.838986
+vlc_X_kurtosis,Gaze velocity x,0.101466,0.10767,0.059097,0.089595
+vlc_Y_median,Gaze velocity y,0.823396,1.02654,0.892734,0.911742
+vlc_Y_iqr,Gaze velocity y,0.479618,1.027455,1.469262,0.980729
+vlc_Y_p05,Gaze velocity y,0.476145,0.861958,0.478756,0.601662
+vlc_Y_p95,Gaze velocity y,4.0027,2.074799,2.556511,2.906157
+vlc_Y_skew,Gaze velocity y,0.372317,0.218774,0.451912,0.348772
+vlc_Y_kurtosis,Gaze velocity y,0.290249,0.199805,0.263784,0.252358
+spc_median,Gaze speed,0.852036,0.609205,0.399041,0.625223
+spc_iqr,Gaze speed,0.279274,0.159412,0.079467,0.175111
+spc_p05,Gaze speed,1.807809,5.783834,8.813779,5.386895
+spc_p95,Gaze speed,0.391552,0.211502,0.425561,0.344513
+spc_skew,Gaze speed,0.089346,0.121841,0.304935,0.170448
+spc_kurtosis,Gaze speed,0.097081,0.224133,0.252634,0.189075
+dyc_X_higuchi,Fractal dimension,0.753906,0.990667,0.495906,0.745915
+dyc_Y_higuchi,Fractal dimension,0.483434,0.424929,0.255372,0.389842
+dyhc,Fractal dimension,2.222441,0.268646,1.071375,1.214181
+dyc_X_decorr,Decorrelation time x,1.087765,0.435521,0.219897,0.592799
+dyc_X_sampen,Sample entropy x,1.088018,2.033149,0.418138,1.174025
+dyc_X_dfa,DFA exponent x,0.619179,0.317694,0.194857,0.382804
+dyc_Y_decorr,Decorrelation time y,9.28835,5.489332,6.227636,7.058484
+dyc_Y_sampen,Sample entropy y,1.448045,0.581351,0.577528,0.88292
+dyc_Y_dfa,DFA exponent y,1.293112,0.615065,0.341538,0.762396

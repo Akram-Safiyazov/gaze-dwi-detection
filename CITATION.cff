@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived data, please cite the accompanying paper."
+title: "Interpretable gaze-based detection of alcohol-impaired driving"
+abstract: >-
+  Analysis code and derived data for a driving-simulator study comparing
+  engineered gaze features against the Random Convolutional Kernel Transform for
+  detecting alcohol impairment from eye movement alone, under
+  leave-one-subject-out validation.
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/Akram-Safiyazov/gaze-dwi-detection"
+keywords:
+  - driver monitoring
+  - eye tracking
+  - alcohol impairment
+  - interpretable machine learning
+  - time series classification
+authors:
+  - family-names: Miller
+    given-names: Ryan
+    email: millerry@grinnell.edu
+    affiliation: "Department of Statistics, Grinnell College"
+    orcid: "https://orcid.org/0000-0003-0446-9992"
+  - family-names: Safiyazov
+    given-names: Akram
+    email: safiyazo@grinnell.edu
+    affiliation: "Department of Statistics, Grinnell College"
+    orcid: "https://orcid.org/0009-0001-6097-9973"
+  - family-names: Satav
+    given-names: Anshul
+    email: satavans@grinnell.edu
+    affiliation: "Department of Statistics, Grinnell College"
+  - family-names: Brown
+    given-names: Timothy
+    email: timothy-l-brown@uiowa.edu
+    affiliation: "Driving Safety Research Institute, The University of Iowa"
+    orcid: "https://orcid.org/0000-0001-7530-9801"
+preferred-citation:
+  title: >-
+    Interpretable Gaze-Based Detection of Alcohol-Impaired Driving: Engineered
+    Features at Parity with Random Convolutional Kernels
+  authors:
+    - family-names: Miller
+      given-names: Ryan
+    - family-names: Safiyazov
+      given-names: Akram
+    - family-names: Satav
+      given-names: Anshul
+    - family-names: Brown
+      given-names: Timothy
+  year: 2027

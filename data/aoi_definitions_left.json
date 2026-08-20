@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "source": "hdbscan min_cluster_size=200, min_samples=25, seed=0, n_fit=40000",
+    "eye": "Left",
+    "coverage_pct": 99.0,
+    "sizing": "empirical Mahalanobis radius at coverage_pct of each cluster's points",
+    "units": "gaze direction vector components (dimensionless)",
+    "created": "2026-07-15"
+  },
+  "defaults": {
+    "buffer": 0.0
+  },
+  "aois": [
+    {
+      "id": 0,
+      "name": "Rearview",
+      "shape": "ellipse",
+      "cx": 0.6579,
+      "cy": 0.2503,
+      "a": 0.1765,
+      "b": 0.1138,
+      "angle_deg": 172.58,
+      "buffer": 0.0,
+      "n_fit_points": 209
+    },
+    {
+      "id": 1,
+      "name": "Right Mirror",
+      "shape": "ellipse",
+      "cx": 0.7721,
+      "cy": -0.0923,
+      "a": 0.2347,
+      "b": 0.1679,
+      "angle_deg": 176.77,
+      "buffer": 0.0,
+      "n_fit_points": 380
+    },
+    {
+      "id": 2,
+      "name": "Left_Mirror",
+      "shape": "ellipse",
+      "cx": -0.5463,
+      "cy": -0.0812,
+      "a": 0.2308,
+      "b": 0.2024,
+      "angle_deg": -172.39,
+      "buffer": 0.0,
+      "n_fit_points": 551
+    },
+    {
+      "id": 3,
+      "name": "Road",
+      "shape": "ellipse",
+      "cx": 0.0484,
+      "cy": 0.0442,
+      "a": 0.1702,
+      "b": 0.2096,
+      "angle_deg": 98.96,
+      "buffer": 0.0,
+      "n_fit_points": 31073
+    },
+    {
+      "id": 4,
+      "name": "Dashboard",
+      "shape": "ellipse",
+      "cx": 0.0948,
+      "cy": -0.3234,
+      "a": 0.1362,
+      "b": 0.1609,
+      "angle_deg": 93.08,
+      "buffer": 0.0,
+      "n_fit_points": 2632
+    }
+  ]
+}

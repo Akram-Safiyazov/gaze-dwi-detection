@@ -1,0 +1,20 @@
+# Raw recordings
+/data/raw/*
+!/data/raw/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Tooling
+.ruff_cache/

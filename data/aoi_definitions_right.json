@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "source": "right-eye ellipses fit independently from right-eye fixation data; values reviewed and confirmed",
+    "eye": "Right",
+    "coverage_pct": 99.0,
+    "sizing": "empirical Mahalanobis radius at coverage_pct of each cluster's points",
+    "units": "gaze direction vector components (dimensionless)",
+    "created": "2026-07-15",
+    "revised": "2026-07-16",
+    "derivation": {
+      "note": "All ellipse values below are an independent right-eye fit, confirmed by the author. This SUPERSEDES the earlier approximation (right-eye cx = left-eye cx + constant 0.059 offset, other params copied from the left-eye fit), which mis-located every AOI except Road (see notebooks/04_aoi_heatmap_validation.ipynb)."
+    }
+  },
+  "defaults": {
+    "buffer": 0.0
+  },
+  "aois": [
+    {
+      "id": 0,
+      "name": "Rearview",
+      "shape": "ellipse",
+      "cx": 0.5569,
+      "cy": 0.2703,
+      "a": 0.1765,
+      "b": 0.1438,
+      "angle_deg": 172.58,
+      "buffer": 0.0,
+      "n_fit_points": 209
+    },
+    {
+      "id": 1,
+      "name": "Right Mirror",
+      "shape": "ellipse",
+      "cx": 0.7011,
+      "cy": -0.0923,
+      "a": 0.2447,
+      "b": 0.1779,
+      "angle_deg": 176.77,
+      "buffer": 0.0,
+      "n_fit_points": 380
+    },
+    {
+      "id": 2,
+      "name": "Left_Mirror",
+      "shape": "ellipse",
+      "cx": -0.6073,
+      "cy": -0.0812,
+      "a": 0.2608,
+      "b": 0.2124,
+      "angle_deg": -172.39,
+      "buffer": 0.0,
+      "n_fit_points": 551
+    },
+    {
+      "id": 3,
+      "name": "Road",
+      "shape": "ellipse",
+      "cx": 0.0,
+      "cy": 0.0442,
+      "a": 0.1902,
+      "b": 0.2096,
+      "angle_deg": 98.96,
+      "buffer": 0.0,
+      "n_fit_points": 31073
+    },
+    {
+      "id": 4,
+      "name": "Dashboard",
+      "shape": "ellipse",
+      "cx": 0.0,
+      "cy": -0.3434,
+      "a": 0.1562,
+      "b": 0.1909,
+      "angle_deg": 93.08,
+      "buffer": 0.0,
+      "n_fit_points": 2632
+    }
+  ]
+}
